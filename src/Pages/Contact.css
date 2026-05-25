@@ -1,0 +1,226 @@
+.page-tital{
+     height: 500px;
+
+  background-image: url("https://bootstrapmade.com/content/demo/Travely/assets/img/travel/showcase-7.webp");
+
+  background-size: cover;
+
+  background-position: center;
+
+  position: relative;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+  padding: 160px 0 80px 0;
+}
+.overlay {
+  position: absolute;
+
+  inset: 0;
+
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.about-content{
+    position: relative;
+
+  z-index: 2;
+}
+.about-tital{
+    font-weight: 800
+    
+}
+.about-text{
+     max-width: 700px;
+
+  margin: 25px auto;
+
+  font-size: 1.2rem;
+
+  color: #fff;
+}
+
+.custom-breadcrumb .breadcrumb-item + .breadcrumb-item::before {
+  content: "/" !important;
+  color: white !important;
+  font-weight: normal !important;
+  font-size: 20px;
+}
+
+/* contact form */
+.contact-section {
+  background: #f7f9fc;
+}
+
+/* INFO TILE */
+
+.info-tile {
+  background: #fff;
+  padding: 30px 20px;
+  border-radius: 20px;
+  text-align: center;
+  height: 100%;
+  transition: 0.3s;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.info-tile:hover {
+  transform: translateY(-5px);
+}
+
+.tile-icon {
+  width: 70px;
+  height: 70px;
+  background: #0d6efd;
+  color: white;
+  margin: auto;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.info-tile h4 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.info-tile p {
+  color: #666;
+  margin: 0;
+  
+}
+
+/* MAP */
+
+.map-wrapper {
+  height: 350px;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.map-wrapper iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* CONNECT BAR */
+
+.connect-bar {
+  background: #fff;
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.connect-label {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.connect-icons {
+  display: flex;
+  gap: 12px;
+}
+
+.connect-icons a {
+  width: 45px;
+  height: 45px;
+  background: #f1f3f6;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #333;
+  font-size: 20px;
+  transition: 0.3s;
+  text-decoration: none;
+}
+
+.connect-icons a:hover {
+  background: #20796a;
+  color: white;
+  transform: translateY(-4px);
+}
+
+/* FORM CARD */
+
+.form-card {
+  background: white;
+  padding: 40px;
+  border-radius: 24px;
+  box-shadow: 0 5px 30px rgba(0, 0, 0, 0.05);
+}
+
+.form-header h3 {
+  font-size: 50px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.form-header p {
+  color: #666;
+  margin-bottom: 30px;
+  font-size: 22px;
+}
+
+.form-control {
+  border-radius: 12px;
+  padding: 14px;
+  border: 1px solid #ddd;
+}
+
+.fw-bold{
+    font-size: 20px;
+}
+
+.form-control:focus {
+  box-shadow: none;
+  border-color: #147059;
+}
+
+/* BUTTON */
+
+.btn-dispatch {
+  background: #128661 !important;
+  border: none !important;
+  padding: 14px 28px !important;
+  border-radius: 50px !important;
+  font-weight: 600 !important;
+  display: flex !important;
+  align-items: center;
+  transition: 0.3s !important;
+}
+
+.btn-dispatch:hover {
+  background: #0b846c !important;
+  transform: translateY(-3px);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .connect-bar {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .form-card {
+    padding: 25px;
+  }
+
+  .form-header h3 {
+    font-size: 26px;
+  }
+}

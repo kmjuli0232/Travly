@@ -1,0 +1,169 @@
+.page-tital{
+     height: 500px;
+
+  background-image: url("https://bootstrapmade.com/content/demo/Travely/assets/img/travel/showcase-7.webp");
+
+  background-size: cover;
+
+  background-position: center;
+
+  position: relative;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+  padding: 160px 0 80px 0;
+}
+.overlay {
+  position: absolute;
+
+  inset: 0;
+
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.about-content{
+    position: relative;
+
+  z-index: 2;
+}
+.about-tital{
+    font-weight: 800
+    
+}
+.about-text{
+     max-width: 700px;
+
+  margin: 25px auto;
+
+  font-size: 1.2rem;
+
+  color: #fff;
+}
+
+.custom-breadcrumb .breadcrumb-item + .breadcrumb-item::before {
+  content: "/" !important;
+  color: white !important;
+  font-weight: normal !important;
+  font-size: 20px;
+}
+
+/* about section */
+
+.about-section {
+  padding: 30px  0;
+}
+
+.about-subtitle {
+  color: #29ac90;
+  font-weight: 700;
+  font-size: 20px;
+  letter-spacing: 1px;
+}
+
+.about-heading {
+  font-size: 48px;
+  font-weight: 800;
+  margin: 20px 0;
+  line-height: 1.2;
+}
+
+.about-para {
+  font-size: 23px;
+  line-height: 1.8;
+  color: #555;
+}
+.about-paraa{
+  font-size: 22px;
+  line-height: 1.8;
+  color: #555;
+}
+
+.about-img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+.about-img:hover {
+  transform: scale(1.03);
+}
+
+.img-top {
+  margin-top: 20px;
+}
+
+/* state section */
+
+.stats-section {
+  margin-top: 10px;
+}
+
+.stats-row {
+  background: #12c48b;
+  padding: 50px 20px;
+  border-radius: 25px;
+  box-shadow: 0 15px 40px rgba(18, 196, 139, 0.3);
+}
+
+.stat-box h2 {
+  font-size: 48px;
+  font-weight: 800;
+}
+
+.stat-box p {
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+
+/* cards */
+.travel-card {
+  border-radius: 22px;
+  overflow: hidden;
+  position: relative;
+  background: #fff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+  transition: 0.3s;
+}
+
+.travel-card::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 6px;
+  height: 100%;
+  background: #8ee6c8;
+}
+
+.travel-card:hover {
+  transform: translateY(-8px);
+}
+
+.travel-card-body {
+  padding: 45px 35px;
+}
+
+.travel-icon i {
+  font-size: 42px;
+  color: #12c48b;
+}
+
+.travel-heading {
+  font-size: 24px;
+  font-weight: 700;
+  margin-top: 35px;
+  margin-bottom: 25px;
+  color: #071c35;
+}
+
+.travel-text {
+  font-size: 18px;
+  line-height: 1.9;
+  color: #667085;
+}

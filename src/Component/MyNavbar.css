@@ -1,0 +1,83 @@
+.custom-navbar {
+  width: 90%;
+  margin: 20px auto;
+
+  padding: 15px 25px;
+
+  border-radius: 60px;
+
+  background: rgba(0, 0, 0, 0.5);
+
+  backdrop-filter: blur(10px);
+
+  -webkit-backdrop-filter: blur(10px);
+
+  z-index: 1000;
+}
+
+/* Logo */
+.logo {
+  color: white !important;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+/* Nav Links */
+.nav-links .nav-link {
+  color: white !important;
+  margin: 0 12px;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+/* Active Link */
+.active-link {
+  color: #00d084 !important;
+}
+
+/* Hover */
+.nav-links .nav-link:hover {
+  color: #00d084 !important;
+}
+
+/* Button */
+.start-btn {
+  background: #00d084;
+  color: white;
+
+  border: none;
+
+  padding: 12px 28px;
+
+  border-radius: 40px;
+
+  font-weight: 600;
+
+  transition: 0.3s;
+}
+
+.start-btn:hover {
+  background: #00b374;
+}
+
+/* Mobile Toggle */
+.toggle-btn {
+  background: white;
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+  .custom-navbar {
+    border-radius: 20px;
+  }
+
+  .nav-links {
+    text-align: center;
+    margin-top: 20px;
+  }
+
+  .start-btn {
+    margin-top: 15px;
+    width: 100%;
+  }
+}

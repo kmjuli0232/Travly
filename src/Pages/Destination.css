@@ -1,0 +1,180 @@
+.page-tital{
+     height: 500px;
+
+  background-image: url("https://bootstrapmade.com/content/demo/Travely/assets/img/travel/showcase-7.webp");
+
+  background-size: cover;
+
+  background-position: center;
+
+  position: relative;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+  padding: 160px 0 80px 0;
+}
+.overlay {
+  position: absolute;
+
+  inset: 0;
+
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.about-content{
+    position: relative;
+
+  z-index: 2;
+}
+.about-tital{
+    font-weight: 800
+    
+}
+.about-text{
+     max-width: 700px;
+
+  margin: 25px auto;
+
+  font-size: 1.2rem;
+
+  color: #fff;
+}
+
+.custom-breadcrumb .breadcrumb-item + .breadcrumb-item::before {
+  content: "/" !important;
+  color: white !important;
+  font-weight: normal !important;
+  font-size: 20px;
+}
+
+/* destination section */
+
+.destination-section{
+    padding: 60px 0;
+}
+
+.dest-heading{
+   font-size: 50px;
+   font-weight: 500;
+    line-height: 1.2;
+    font-family: "Raleway", sans-serif;
+    
+
+}
+
+.dest-para{
+    font-size: 20px;
+    line-height: 1.5;
+    margin-top: 15px;
+
+}
+
+/* button- section */
+
+.filter-buttons button {
+  border: none;
+  background: #f3f5f7;
+  padding: 12px 22px;
+  border-radius: 30px;
+  margin: 8px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.filter-buttons button:hover {
+  background: #12c48b;
+  color: white;
+}
+
+.active-btn {
+  background: #12c48b !important;
+  color: white !important;
+}
+
+.filter-buttons .active-btn {
+  background: #12c48b;
+  color: white;
+}
+
+.place-card {
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.place-card:hover {
+  transform: translateY(-8px);
+}
+
+.card-img-wrapper {
+  position: relative;
+  overflow: hidden;
+}
+
+.card-img-wrapper img {
+  height: 280px;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+.place-card:hover img {
+  transform: scale(1.08);
+}
+
+.place-badge {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  background: #12c48b;
+  color: white;
+  padding: 7px 16px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.location-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #12c48b;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.place-text {
+  color: #667085;
+  line-height: 1.8;
+  font-size: 16px;
+}
+
+.place-meta {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 25px;
+  margin-bottom: 25px;
+  font-weight: 600;
+}
+
+.price {
+  color: #12c48b;
+}
+
+.discover-link {
+  text-decoration: none;
+  color: #071c35;
+  font-weight: 700;
+}
+
+.discover-link i {
+  margin-left: 8px;
+}
+
+.discover-link:hover{
+    color: #12c48b
+    
+}

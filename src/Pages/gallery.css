@@ -1,0 +1,125 @@
+.page-tital{
+     height: 500px;
+
+  background-image: url("https://bootstrapmade.com/content/demo/Travely/assets/img/travel/showcase-7.webp");
+
+  background-size: cover;
+
+  background-position: center;
+
+  position: relative;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+  padding: 160px 0 80px 0;
+}
+.overlay {
+  position: absolute;
+
+  inset: 0;
+
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.about-content{
+    position: relative;
+
+  z-index: 2;
+}
+.about-tital{
+    font-weight: 800
+    
+}
+.about-text{
+     max-width: 700px;
+
+  margin: 25px auto;
+
+  font-size: 1.2rem;
+
+  color: #fff;
+}
+
+.custom-breadcrumb .breadcrumb-item + .breadcrumb-item::before {
+  content: "/" !important;
+  color: white !important;
+  font-weight: normal !important;
+  font-size: 20px;
+}
+
+/* imagr section */
+
+.photo-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.photo-card img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  transition: 0.5s ease;
+  display: block;
+}
+
+.photo-card.wide img {
+  height: 400px;
+}
+
+.card-hover {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  opacity: 0;
+  transition: 0.4s ease;
+}
+
+.expand-btn {
+  width: 65px;
+  height: 65px;
+  background: white;
+  border-radius: 50%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 24px;
+  color: #16a34a;
+
+  transform: scale(0.7);
+  transition: 0.4s ease;
+}
+
+.photo-card:hover img {
+  transform: scale(1.1);
+}
+
+.photo-card:hover .card-hover {
+  opacity: 1;
+}
+
+.photo-card:hover .expand-btn {
+  transform: scale(1);
+}
+
+@media (max-width: 768px) {
+  .gallery-title {
+    font-size: 32px;
+  }
+
+  .photo-card img,
+  .photo-card.wide img {
+    height: 260px;
+  }
+}
